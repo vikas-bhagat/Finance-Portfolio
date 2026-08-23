@@ -30,18 +30,35 @@ const FLOAT_CHIPS = [
 ];
 
 function PhotoStage() {
-  const [srcIndex, setSrcIndex] = useState(0);
+  const [photoSrc, setPhotoSrc] = useState<string | null>(null);
+  const [checked, setChecked] = useState(false);
   const [reduced, setReduced] = useState(false);
   const [lowPower, setLowPower] = useState(false);
-  const sources = ["/profile.png", "/profile.jpg"];
-  const failed = srcIndex >= sources.length;
 
   useEffect(() => {
+    let cancelled = false;
+    const probe = async () => {
+      for (const src of ["/profile.png", "/profile.jpg"]) {
+        try {
+          const res = await fetch(src, { method: "HEAD" });
+          if (res.ok && !cancelled) {
+            setPhotoSrc(src);
+            break;
+          }
+        } catch {
+          /* ignore */
+        }
+      }
+      if (!cancelled) setChecked(true);
+    };
+    probe();
     setReduced(window.matchMedia("(prefers-reduced-motion: reduce)").matches);
     setLowPower(
-      window.innerWidth < 768 ||
-        (navigator.hardwareConcurrency ?? 8) <= 4
+      window.innerWidth < 768 || (navigator.hardwareConcurrency ?? 8) <= 4
     );
+    return () => {
+      cancelled = true;
+    };
   }, []);
 
   return (
@@ -78,21 +95,19 @@ function PhotoStage() {
           transition={{ duration: 0.9, delay: 0.35, ease: [0.21, 0.6, 0.35, 1] }}
           className="relative h-full w-full overflow-hidden rounded-full border-2 border-white/20 bg-gradient-to-br from-base-800 to-base-950 shadow-card animate-float"
         >
-          {!failed ? (
+          {photoSrc ? (
             <Image
-              key={sources[srcIndex]}
-              src={sources[srcIndex]}
+              src={photoSrc}
               alt="Vikas Bhagat — profile photo"
               fill
               priority
               sizes="(max-width: 1024px) 300px, 460px"
               className="object-cover"
-              onError={() => setSrcIndex((i) => i + 1)}
             />
           ) : (
             <div className="flex h-full w-full items-center justify-center bg-[radial-gradient(circle_at_30%_25%,rgba(56,189,248,0.35),rgba(139,92,246,0.2)_55%,transparent)]">
               <span className="font-display text-7xl font-bold text-white/90 md:text-8xl">
-                VB
+                {checked ? "VB" : "…"}
               </span>
             </div>
           )}
