@@ -23,37 +23,42 @@ const mono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL ?? "https://vikas-bhagat.vercel.app"
+    process.env.NEXT_PUBLIC_SITE_URL || "https://finance-portfolio-hazel.vercel.app"
   ),
   title: {
-    default: "Vikas Bhagat — Finance × Data × Technology",
+    default: "Vikas Bhagat  -  Finance & Financial Analysis",
     template: "%s | Vikas Bhagat",
   },
   description:
-    "PGDM Finance student with a BCA background — turning data into insights and insights into better business decisions. Projects in AI stock analysis, Power BI and Tableau.",
+    "PGDM Finance student at Kohinoor Management School, Mumbai, with a BCA background and three internships across financial analysis and data operations. Financial statement analysis, valuation, modelling and data analytics.",
   keywords: [
     "Vikas Bhagat",
     "Finance",
-    "Data Analytics",
-    "Business Analysis",
+    "Financial Analysis",
+    "Financial Modelling",
+    "Company Valuation",
+    "DCF Valuation",
+    "Equity Research",
+    "Financial Statement Analysis",
     "Power BI",
-    "Tableau",
-    "Python",
-    "Portfolio",
+    "MS Excel",
+    "Data Analytics",
+    "PGDM Finance",
+    "Mumbai",
   ],
   authors: [{ name: "Vikas Bhagat" }],
   openGraph: {
     type: "website",
-    title: "Vikas Bhagat — Finance × Data × Technology",
+    title: "Vikas Bhagat  -  Finance & Financial Analysis",
     description:
-      "Premium interactive portfolio of a PGDM Finance student blending finance, data analytics and technology.",
+      "Finance portfolio of a PGDM Finance student focused on financial analysis, valuation and data analytics.",
     siteName: "Vikas Bhagat Portfolio",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Vikas Bhagat — Finance × Data × Technology",
+    title: "Vikas Bhagat  -  Finance & Financial Analysis",
     description:
-      "Turning Data into Insights and Insights into Better Business Decisions.",
+      "Financial analysis, valuation and modelling  -  with data analytics as a supporting strength.",
   },
   robots: { index: true, follow: true },
 };

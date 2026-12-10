@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = process.env.NEXT_PUBLIC_SITE_URL ?? "https://vikas-bhagat.vercel.app";
+  const base = process.env.NEXT_PUBLIC_SITE_URL || "https://finance-portfolio-hazel.vercel.app";
   return [
     {
       url: base,

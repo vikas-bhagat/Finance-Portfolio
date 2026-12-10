@@ -40,8 +40,7 @@ export default function JourneyTimeline() {
                   <div
                     className={cn(
                       "relative flex items-start gap-5 pl-14 md:w-1/2 md:gap-0 md:pl-0",
-                      isLeft
-                        ? "md:pr-12"
+                      isLeft ? "md:pr-12"
                         : "md:ml-auto md:pl-12"
                     )}
                   >
@@ -49,7 +48,7 @@ export default function JourneyTimeline() {
                     <button
                       onClick={() => setOpenIndex(open ? null : i)}
                       aria-expanded={open}
-                      aria-label={`${stage.title} — toggle details`}
+                      aria-label={`${stage.title}  -  toggle details`}
                       className={cn(
                         "group absolute left-0 top-0 z-10 flex h-11 w-11 items-center justify-center rounded-full border font-mono text-sm transition-all duration-300 md:left-auto",
                         isLeft ? "md:-right-[22px]" : "md:-left-[22px]",
@@ -95,7 +94,7 @@ export default function JourneyTimeline() {
                             open ? "text-accent" : "text-slate-500"
                           )}
                         >
-                          ↓
+                          
                         </motion.span>
                       </div>
 
@@ -117,7 +116,7 @@ export default function JourneyTimeline() {
                                   key={d}
                                   className="flex gap-2.5 text-sm leading-relaxed text-slate-400"
                                 >
-                                  <span className="text-accent">▸</span>
+                                  <span className="text-accent"></span>
                                   {d}
                                 </li>
                               ))}

@@ -5,7 +5,7 @@ import Image from "next/image";
 import dynamic from "next/dynamic";
 import { motion } from "framer-motion";
 import TiltCard from "./TiltCard";
-import { LinkedInIcon, GithubIcon, MailIcon } from "./SocialIcons";
+import { LinkedInIcon, MailIcon, PhoneIcon } from "./SocialIcons";
 import { SOCIALS, SITE } from "@/data/site";
 
 const Hero3D = dynamic(() => import("./Hero3D"), {
@@ -24,9 +24,9 @@ function CssOrb() {
 }
 
 const FLOAT_CHIPS = [
-  { icon: "₹", label: "FINANCE", className: "-top-1 right-2 md:right-6", delay: "0s", color: "#34d399" },
-  { icon: "📊", label: "DATA", className: "bottom-10 -left-1 md:left-2", delay: "1.4s", color: "#38bdf8" },
-  { icon: "💻", label: "TECHNOLOGY", className: "bottom-24 right-0 md:-right-3", delay: "2.6s", color: "#a78bfa" },
+  { icon: "", label: "FINANCE", className: "-top-1 right-2 md:right-6", delay: "0s", color: "#34d399" },
+  { icon: "", label: "ANALYSIS", className: "bottom-10 -left-1 md:left-2", delay: "1.4s", color: "#38bdf8" },
+  { icon: "", label: "DATA", className: "bottom-24 right-0 md:-right-3", delay: "2.6s", color: "#a78bfa" },
 ];
 
 function PhotoStage() {
@@ -98,7 +98,7 @@ function PhotoStage() {
           {photoSrc ? (
             <Image
               src={photoSrc}
-              alt="Vikas Bhagat — profile photo"
+              alt="Vikas Bhagat  -  profile photo"
               fill
               priority
               sizes="(max-width: 1024px) 300px, 460px"
@@ -107,7 +107,7 @@ function PhotoStage() {
           ) : (
             <div className="flex h-full w-full items-center justify-center bg-[radial-gradient(circle_at_30%_25%,rgba(56,189,248,0.35),rgba(139,92,246,0.2)_55%,transparent)]">
               <span className="font-display text-7xl font-bold text-white/90 md:text-8xl">
-                {checked ? "VB" : "…"}
+                {checked ? "VB" : "VB"}
               </span>
             </div>
           )}
@@ -161,7 +161,7 @@ export default function Hero() {
       className="relative grid-bg flex min-h-screen items-center overflow-hidden bg-hero-radial"
     >
       <div className="mx-auto grid w-full max-w-6xl items-center gap-14 px-6 pb-28 pt-36 lg:grid-cols-[1.05fr_0.95fr] lg:pb-20 lg:pt-32">
-        {/* left — intro */}
+        {/* left  -  intro */}
         <motion.div variants={container} initial="hidden" animate="show">
           <motion.div variants={item} className="mb-6 inline-flex">
             <span className="glass flex items-center gap-2.5 rounded-full px-4 py-2 font-mono text-[11px] uppercase tracking-[0.22em] text-slate-300">
@@ -169,7 +169,7 @@ export default function Hero() {
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-60" />
                 <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-400" />
               </span>
-              Open to opportunities · PGDM Finance &apos;28
+              Open to opportunities  PGDM Finance &apos;28
             </span>
           </motion.div>
 
@@ -186,29 +186,28 @@ export default function Hero() {
             variants={item}
             className="mt-5 font-display text-lg font-semibold text-slate-300 sm:text-xl"
           >
-            Finance <span className="text-accent">×</span> Data{" "}
-            <span className="text-accent">×</span> Technology
+            Finance <span className="text-accent"></span> Financial Analysis{" "}
+            <span className="text-accent"></span> Data Analytics
           </motion.p>
 
           <motion.p
             variants={item}
             className="mt-4 max-w-xl text-base leading-relaxed text-slate-400 md:text-lg"
           >
-            Turning Data into Insights and Insights into Better Business
-            Decisions.
+            {SITE.tagline}
           </motion.p>
 
           <motion.div variants={item} className="mt-9 flex flex-wrap gap-4">
             <a href="#projects" className="btn-primary group">
               EXPLORE MY WORK
               <span className="transition-transform duration-300 group-hover:translate-x-1">
-                →
+                
               </span>
             </a>
             <a href="#resume" className="btn-secondary group">
               VIEW RESUME
               <span className="transition-transform duration-300 group-hover:translate-x-1">
-                →
+                
               </span>
             </a>
           </motion.div>
@@ -216,13 +215,13 @@ export default function Hero() {
           <motion.div variants={item} className="mt-7 flex items-center gap-3">
             {[
               { label: "LinkedIn", href: SOCIALS.linkedin, Icon: LinkedInIcon },
-              { label: "GitHub", href: SOCIALS.github, Icon: GithubIcon },
-              { label: `Email: ${SITE.email}`, href: SOCIALS.email, Icon: MailIcon },
+              { label: "Email", href: SOCIALS.email, Icon: MailIcon },
+              { label: `Call ${SITE.phone}`, href: SOCIALS.phone, Icon: PhoneIcon },
             ].map(({ label, href, Icon }) => (
               <a
                 key={label}
                 href={href}
-                target={href.startsWith("mailto") ? undefined : "_blank"}
+                target={href.startsWith("mailto") || href.startsWith("tel") ? undefined : "_blank"}
                 rel="noopener noreferrer"
                 aria-label={label}
                 title={label}
@@ -235,12 +234,12 @@ export default function Hero() {
               href={SOCIALS.email}
               className="ml-1 font-mono text-xs tracking-wide text-slate-500 transition-colors hover:text-accent"
             >
-              vikasbhagat3011@gmail.com
+              {SITE.email}
             </a>
           </motion.div>
         </motion.div>
 
-        {/* right — photo + 3D */}
+        {/* right  -  photo + 3D */}
         <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}

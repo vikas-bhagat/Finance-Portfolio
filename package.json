@@ -10,8 +10,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint",
-    "generate:resume": "node scripts/generate-resume.mjs"
+    "lint": "next lint"
   },
   "dependencies": {
     "@react-three/drei": "^9.114.3",

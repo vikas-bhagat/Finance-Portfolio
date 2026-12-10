@@ -4,6 +4,7 @@ export type EducationItem = {
   school: string;
   period: string;
   status: string;
+  score?: string;
   highlights: string[];
 };
 
@@ -11,25 +12,27 @@ export const EDUCATION: EducationItem[] = [
   {
     degree: "PGDM",
     field: "Finance",
-    school: "Kohinoor Management School",
-    period: "2026 — 2028",
+    school: "Kohinoor Management School, Mumbai",
+    period: "2026  -  2028",
     status: "Pursuing",
     highlights: [
-      "Core finance: corporate finance, markets, accounting",
-      "Analytics-forward electives",
-      "Live projects & case competitions",
+      "Post Graduate Diploma in Management",
+      "Finance specialisation",
+      "Mumbai, Maharashtra",
     ],
   },
   {
     degree: "BCA",
     field: "Computer Applications",
-    school: "Yashwantrao Chavan Maharashtra Open University",
-    period: "Completed 2026",
-    status: "Completed ✓",
+    school:
+      "Yashwantrao Chavan Maharashtra Open University, Nashik",
+    period: "2023  -  2026",
+    status: "Completed",
+    score: "67.63%",
     highlights: [
-      "Programming, DBMS & computational foundations",
-      "Data analytics self-learning track alongside",
-      "Graduated with a builder's mindset",
+      "Bachelor of Computer Applications",
+      "Nashik, Maharashtra",
+      "Completed in 2026",
     ],
   },
 ];

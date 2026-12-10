@@ -4,7 +4,7 @@ import { Stagger, StaggerItem } from "./Reveal";
 import TiltCard from "./TiltCard";
 import { EDUCATION } from "@/data/education";
 
-const ICONS = ["📈", "🎓"];
+const ICONS = ["", ""];
 
 export default function Education() {
   return (
@@ -36,7 +36,7 @@ export default function Education() {
                     <span
                       className={`rounded-full px-3 py-1 font-mono text-[10px] font-bold uppercase tracking-widest ${
                         edu.status.includes("Completed")
-                          ? "bg-emerald-400/10 text-emerald-400"
+                           ? "bg-emerald-400/10 text-emerald-400"
                           : "bg-accent/10 text-accent"
                       }`}
                     >
@@ -46,7 +46,7 @@ export default function Education() {
 
                   <h3 className="mt-6 font-display text-2xl font-bold text-white">
                     {edu.degree}{" "}
-                    <span className="text-gradient">— {edu.field}</span>
+                    <span className="text-gradient"> -  {edu.field}</span>
                   </h3>
                   <p className="mt-1.5 text-sm font-medium text-slate-400">
                     {edu.school}
@@ -54,6 +54,11 @@ export default function Education() {
                   <p className="mt-1 font-mono text-xs tracking-wider text-slate-500">
                     {edu.period}
                   </p>
+                  {edu.score && (
+                    <p className="mt-1 font-mono text-xs tracking-wider text-emerald-400/90">
+                      Percentage: {edu.score}
+                    </p>
+                  )}
 
                   <ul className="mt-5 space-y-2.5 border-t border-white/10 pt-5">
                     {edu.highlights.map((h) => (
@@ -61,7 +66,7 @@ export default function Education() {
                         key={h}
                         className="flex gap-2.5 text-sm leading-relaxed text-slate-300"
                       >
-                        <span className="text-accent">▸</span>
+                        <span className="text-accent"></span>
                         {h}
                       </li>
                     ))}
@@ -75,11 +80,11 @@ export default function Education() {
         {/* connecting timeline strip */}
         <Reveal delay={0.15}>
           <div className="glass mt-8 flex items-center justify-between gap-4 overflow-x-auto rounded-full px-8 py-4 font-mono text-[10px] uppercase tracking-[0.22em] text-slate-500">
-            <span>BCA · COMPUTING</span>
-            <span aria-hidden className="text-accent">━━▶</span>
-            <span>SELF-TAUGHT ANALYTICS</span>
-            <span aria-hidden className="text-violet-glow">━━▶</span>
-            <span className="whitespace-nowrap text-white">PGDM FINANCE</span>
+            <span>BCA  2023-2026</span>
+            <span aria-hidden className="text-accent"></span>
+            <span>INTERNSHIPS  FINANCE &amp; DATA</span>
+            <span aria-hidden className="text-violet-glow"></span>
+            <span className="whitespace-nowrap text-white">PGDM FINANCE  2026-2028</span>
           </div>
         </Reveal>
       </div>

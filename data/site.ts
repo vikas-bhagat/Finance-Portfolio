@@ -2,19 +2,22 @@ export const SITE = {
   name: "Vikas Bhagat",
   firstName: "Vikas",
   initials: "VB",
-  role: "PGDM Finance Student × Data Analytics Enthusiast × Technology Learner",
-  tagline:
-    "Turning Data into Insights and Insights into Better Business Decisions.",
+  role: "Finance & Financial Analysis Professional",
+  headline: "Finance  Financial Analysis  Data Analytics",
+  tagline: "Turning financial data into clear, decision-ready insights.",
   intro:
-    "I am a PGDM Finance student with a background in Computer Applications. I am interested in combining financial knowledge, data analytics and technology to solve real-world business problems.",
+    "I am currently pursuing PGDM in Finance at Kohinoor Management School, Mumbai, and have completed my Bachelor of Computer Applications (BCA). I have experience in financial analysis and data operations through three internships. My interests include financial statement analysis, financial modelling, company valuation, equity research and data analytics. I enjoy understanding business performance through financial data and analytical tools. I am continuously developing my finance and analytical skills.",
+  location: "Mumbai, India",
   email: "vikasbhagat3011@gmail.com",
-  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://vikas-bhagat.vercel.app",
+  phone: "+91 9960143420",
+  phoneHref: "tel:+919960143420",
+  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://finance-portfolio-hazel.vercel.app",
 };
 
 export const SOCIALS = {
   linkedin: "https://www.linkedin.com/in/vikas-bhagat-/",
-  github: "https://github.com/vikas-bhagat",
   email: `mailto:${SITE.email}`,
+  phone: SITE.phoneHref,
 } as const;
 
 export const NAV_LINKS = [

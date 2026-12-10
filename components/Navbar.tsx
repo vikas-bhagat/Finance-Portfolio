@@ -124,8 +124,7 @@ export default function Navbar() {
                       onClick={() => setOpen(false)}
                       className={cn(
                         "block rounded-2xl px-4 py-3 font-display text-sm font-semibold tracking-wide transition-colors",
-                        active === link.id
-                          ? "bg-accent/10 text-accent"
+                        active === link.id ? "bg-accent/10 text-accent"
                           : "text-slate-300 hover:bg-white/5"
                       )}
                     >

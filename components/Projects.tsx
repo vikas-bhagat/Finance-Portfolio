@@ -8,13 +8,14 @@ export default function Projects() {
     <section id="projects" className="relative py-24 md:py-32">
       <div className="mx-auto max-w-6xl px-6">
         <SectionHeading
-          eyebrow="Selected Work"
+          eyebrow="Featured Finance Projects"
           title={
             <>
-              PROJECTS THAT <span className="text-gradient">SHIP VALUE</span>
+              FINANCIAL ANALYSIS &amp;{" "}
+              <span className="text-gradient">VALUATION</span>
             </>
           }
-          subtitle="Finance problems, solved with data tooling and shipped as working products."
+          subtitle="My core finance work  -  financial statement analysis, modelling and company valuation."
         />
         <div className="space-y-10 lg:space-y-14">
           {PROJECTS.map((project, i) => (

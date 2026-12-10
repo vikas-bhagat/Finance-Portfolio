@@ -1,13 +1,12 @@
-import SectionHeading from "./SectionHeading";
 import Reveal from "./Reveal";
-import { SOCIALS } from "@/data/site";
-import { LinkedInIcon, GithubIcon, MailIcon } from "./SocialIcons";
+import { SOCIALS, SITE } from "@/data/site";
+import { LinkedInIcon, MailIcon, PhoneIcon } from "./SocialIcons";
 
 export default function Resume() {
   const socials = [
     { label: "LINKEDIN", href: SOCIALS.linkedin, Icon: LinkedInIcon },
-    { label: "GITHUB", href: SOCIALS.github, Icon: GithubIcon },
     { label: "EMAIL", href: SOCIALS.email, Icon: MailIcon },
+    { label: "CALL", href: SOCIALS.phone, Icon: PhoneIcon },
   ];
 
   return (
@@ -27,29 +26,39 @@ export default function Resume() {
             <p className="eyebrow justify-center">Resume</p>
             <h2 className="font-display text-3xl font-bold text-white md:text-4xl">
               WANT THE{" "}
-              <span className="text-gradient">TRADITIONAL VERSION?</span>
+              <span className="text-gradient">TRADITIONAL VERSION|</span>
             </h2>
             <p className="mx-auto mt-4 max-w-md text-slate-400">
-              A clean, one-page, ATS-friendly PDF — standard headings, no
-              graphics, easy for recruiters and resume parsers to read.
+              My latest finance resume - financial analysis, valuation and data
+              analytics experience. Download a recruiter-ready copy.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
               <a
-                href="/resume.pdf"
-                download="Vikas-Bhagat-Resume.pdf"
+                href="/Vikas-Bhagat-Resume-KMS.pdf"
+                download="Vikas-Bhagat-Resume-KMS.pdf"
                 className="btn-primary !px-9 !py-4 text-base"
               >
-                ⬇ DOWNLOAD ATS-FRIENDLY RESUME
+                DOWNLOAD RESUME (PDF)
+              </a>
+              <a
+                href="/Vikas-Bhagat-Resume-KMS.docx"
+                download="Vikas-Bhagat-Resume-KMS.docx"
+                className="btn-secondary !px-7 !py-4 text-sm"
+              >
+                DOWNLOAD DOCX
               </a>
             </div>
+            <p className="mt-4 font-mono text-[10px] uppercase tracking-[0.25em] text-slate-500">
+              PDF &amp; DOCX  Latest version
+            </p>
 
             <div className="mt-9 flex items-center justify-center gap-3 border-t border-white/10 pt-8">
               {socials.map(({ label, href, Icon }) => (
                 <a
                   key={label}
                   href={href}
-                  target={href.startsWith("mailto") ? undefined : "_blank"}
+                  target={href.startsWith("mailto") || href.startsWith("tel") ? undefined : "_blank"}
                   rel="noopener noreferrer"
                   aria-label={label.toLowerCase()}
                   className="glass group flex items-center gap-2 rounded-full px-5 py-2.5 font-mono text-xs font-semibold tracking-widest text-slate-300 transition-all duration-300 hover:-translate-y-0.5 hover:border-accent/50 hover:text-accent"
@@ -59,6 +68,10 @@ export default function Resume() {
                 </a>
               ))}
             </div>
+
+            <p className="mt-6 font-mono text-[10px] uppercase tracking-[0.25em] text-slate-600">
+              {SITE.location} | {SITE.phone}
+            </p>
           </div>
         </Reveal>
       </div>

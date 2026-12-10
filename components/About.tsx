@@ -2,30 +2,36 @@ import SectionHeading from "./SectionHeading";
 import Reveal from "./Reveal";
 import { Stagger, StaggerItem } from "./Reveal";
 import TiltCard from "./TiltCard";
+import { SITE } from "@/data/site";
 
 const PILLARS = [
   {
-    icon: "💰",
+    icon: "",
     title: "FINANCE",
     color: "#34d399",
     items: [
-      "Financial Analysis",
-      "Accounting",
-      "Financial Statements",
-      "Business Analysis",
+      "Financial Statement Analysis",
+      "Financial Modelling",
+      "Company Valuation",
+      "Equity Research",
     ],
   },
   {
-    icon: "📊",
-    title: "DATA",
+    icon: "",
+    title: "FINANCIAL ANALYSIS",
     color: "#38bdf8",
-    items: ["Advanced Excel", "Power BI", "Tableau", "SQL"],
+    items: [
+      "Ratio Analysis",
+      "Cash Flow Analysis",
+      "Financial Reporting",
+      "Forecasting",
+    ],
   },
   {
-    icon: "💻",
-    title: "TECHNOLOGY",
+    icon: "",
+    title: "DATA & TOOLS",
     color: "#a78bfa",
-    items: ["Python", "Streamlit", "Flask", "Automation"],
+    items: ["MS Excel", "Power BI", "Basic SQL", "Data Analytics"],
   },
 ];
 
@@ -37,7 +43,7 @@ export default function About() {
           eyebrow="About Me"
           title={
             <>
-              WHO IS <span className="text-gradient">VIKAS?</span>
+              WHO IS <span className="text-gradient">VIKAS|</span>
             </>
           }
         />
@@ -50,7 +56,25 @@ export default function About() {
             >
               &ldquo;
             </span>
-            {`I am a PGDM Finance student with a background in Computer Applications. I am interested in combining financial knowledge, data analytics and technology to solve real-world business problems.`}
+            <div className="space-y-4">
+              <p>
+                I am currently pursuing{" "}
+                <span className="font-semibold text-white">PGDM in Finance</span>{" "}
+                at Kohinoor Management School, Mumbai, and have completed my
+                Bachelor of Computer Applications (BCA).
+              </p>
+              <p>
+                I have experience in financial analysis and data operations
+                through three internships. My interests include financial
+                statement analysis, financial modelling, company valuation,
+                equity research and data analytics.
+              </p>
+              <p>
+                I enjoy understanding business performance through financial data
+                and analytical tools. I am continuously developing my finance and
+                analytical skills.
+              </p>
+            </div>
           </blockquote>
         </Reveal>
 
@@ -69,7 +93,7 @@ export default function About() {
                     {pillar.icon}
                   </div>
                   <h3
-                    className="font-display text-xl font-bold tracking-wide"
+                    className="font-display text-lg font-bold tracking-wide"
                     style={{ color: pillar.color }}
                   >
                     {pillar.title}
@@ -93,6 +117,13 @@ export default function About() {
             </StaggerItem>
           ))}
         </Stagger>
+
+        <Reveal delay={0.15}>
+          <p className="mt-8 text-center font-mono text-[10px] uppercase tracking-[0.3em] text-slate-500">
+            Based in {SITE.location}  Open to finance internships &amp; analyst
+            roles
+          </p>
+        </Reveal>
       </div>
     </section>
   );

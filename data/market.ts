@@ -41,7 +41,7 @@ export const KPIS: Kpi[] = [
   },
   {
     label: "MARKET TREND",
-    value: "BULLISH ▲",
+    value: "BULLISH ",
     change: 0.42,
     spark: [40, 48, 44, 56, 52, 62, 58, 68, 64, 74, 78, 84],
   },
@@ -54,7 +54,7 @@ export const COMPANIES: Company[] = [
     price: 2931.4,
     change: 1.24,
     pe: 24.8,
-    mcap: "₹19.8L Cr",
+    mcap: "19.8L Cr",
     roe: 9.1,
     roce: 10.4,
     de: 0.44,
@@ -68,7 +68,7 @@ export const COMPANIES: Company[] = [
     price: 4102.75,
     change: -0.32,
     pe: 30.1,
-    mcap: "₹14.9L Cr",
+    mcap: "14.9L Cr",
     roe: 51.2,
     roce: 64.7,
     de: 0.07,
@@ -82,7 +82,7 @@ export const COMPANIES: Company[] = [
     price: 1684.2,
     change: 0.87,
     pe: 18.6,
-    mcap: "₹12.8L Cr",
+    mcap: "12.8L Cr",
     roe: 16.8,
     roce: 13.9,
     de: 0.82,
@@ -96,7 +96,7 @@ export const COMPANIES: Company[] = [
     price: 1878.9,
     change: 0.45,
     pe: 27.4,
-    mcap: "₹7.8L Cr",
+    mcap: "7.8L Cr",
     roe: 31.6,
     roce: 39.8,
     de: 0.09,
@@ -110,7 +110,7 @@ export const COMPANIES: Company[] = [
     price: 826.55,
     change: -0.58,
     pe: 10.2,
-    mcap: "₹7.4L Cr",
+    mcap: "7.4L Cr",
     roe: 20.1,
     roce: 11.6,
     de: 1.31,
@@ -142,12 +142,12 @@ export const RATIOS = [
 export const INSIGHTS = [
   {
     title: "Breadth improving",
-    body: "Advance-decline ratio at 1.8× with mid-caps participating — momentum is broadening beyond index heavyweights.",
+    body: "Advance-decline ratio at 1.8 with mid-caps participating  -  momentum is broadening beyond index heavyweights.",
     tone: "up" as const,
   },
   {
     title: "Banking leads quality",
-    body: "PSU banks show EPS growth >20% with re-rating headroom; HDFC Bank offers large-cap stability at 18× earnings.",
+    body: "PSU banks show EPS growth >20% with re-rating headroom; HDFC Bank offers large-cap stability at 18 earnings.",
     tone: "up" as const,
   },
   {
@@ -157,10 +157,10 @@ export const INSIGHTS = [
   },
   {
     title: "INR range-bound",
-    body: "USD/INR holds an 83.5–84.5 band; RBI intervention keeps volatility contained for now.",
+    body: "USD/INR holds an 83.5-84.5 band; RBI intervention keeps volatility contained for now.",
     tone: "flat" as const,
   },
 ];
 
 export const DISCLAIMER =
-  "DEMO DATA — static mock values for illustration only. Not investment advice.";
+  "ILLUSTRATIVE DEMO DATA  -  static values for demonstration only. Not live market information or investment advice.";

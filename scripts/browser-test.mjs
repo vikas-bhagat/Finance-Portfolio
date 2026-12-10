@@ -42,13 +42,14 @@ const result = await page.evaluate(() => {
     })),
     buttons: {
       exploreWork: !!Array.from(document.querySelectorAll("a")).find((a) => a.textContent.includes("EXPLORE MY WORK")),
-      resume: !!Array.from(document.querySelectorAll("a")).find((a) => a.getAttribute("href") === "/resume.pdf"),
+      resume: !!Array.from(document.querySelectorAll("a")).find((a) => a.getAttribute("href") === "/Vikas-Bhagat-Resume-KMS.pdf"),
       mailto: !!Array.from(document.querySelectorAll("a")).find((a) => a.href.startsWith("mailto:vikasbhagat3011@gmail.com")),
       linkedin: !!Array.from(document.querySelectorAll("a")).find((a) => a.href === "https://www.linkedin.com/in/vikas-bhagat-/"),
-      github: !!Array.from(document.querySelectorAll("a")).find((a) => a.href === "https://github.com/vikas-bhagat"),
+      phone: !!Array.from(document.querySelectorAll("a")).find((a) => a.href.startsWith("tel:")),
     },
     financeLabKpi: document.body.innerText.includes("NIFTY 50"),
-    skillOrbits: document.querySelectorAll(".orbit-ring").length,
+    skillGroups: document.querySelectorAll("#skills h3").length,
+    projectCount: document.querySelectorAll("#projects article").length,
   };
 });
 

@@ -9,7 +9,7 @@ export default function Footer() {
             vikas<span className="text-accent">.</span>bhagat
           </p>
           <p className="mt-1 max-w-xs text-xs leading-relaxed text-slate-500">
-            {SITE.role}
+            {SITE.role} | {SITE.location}
           </p>
         </div>
 
@@ -31,13 +31,13 @@ export default function Footer() {
         <div className="flex items-center gap-3">
           {[
             ["LinkedIn", SOCIALS.linkedin],
-            ["GitHub", SOCIALS.github],
             ["Email", SOCIALS.email],
+            ["Phone", SOCIALS.phone],
           ].map(([label, href]) => (
             <a
               key={label}
               href={href}
-              target={href.startsWith("mailto") ? undefined : "_blank"}
+              target={href.startsWith("mailto") || href.startsWith("tel") ? undefined : "_blank"}
               rel="noopener noreferrer"
               className="glass flex h-9 w-9 items-center justify-center rounded-full text-[10px] font-bold text-slate-400 transition-all duration-300 hover:-translate-y-0.5 hover:text-accent"
               aria-label={label}
@@ -50,10 +50,10 @@ export default function Footer() {
 
       <div className="mx-auto mt-10 flex max-w-6xl flex-col items-center gap-2 border-t border-white/5 px-6 pt-6 text-center sm:flex-row sm:justify-between">
         <p className="font-mono text-[10px] tracking-wider text-slate-600">
-          © {new Date().getFullYear()} VIKAS BHAGAT — ALL RIGHTS RESERVED
+           {new Date().getFullYear()} VIKAS BHAGAT  -  ALL RIGHTS RESERVED
         </p>
         <p className="font-mono text-[10px] tracking-wider text-slate-600">
-          NEXT.JS × THREE.JS × TAILWIND — DEPLOYED ON VERCEL
+          NEXT.JS  TAILWIND  -  DEPLOYED ON VERCEL
         </p>
       </div>
     </footer>

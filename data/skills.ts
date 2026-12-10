@@ -1,80 +1,91 @@
-export type Skill = {
-  name: string;
-  blurb: string;
-  project: string;
-  ring: 1 | 2;
+export type SkillGroup = {
+  title: string;
+  icon: string;
   color: string;
+  skills: string[];
 };
 
-export const SKILLS: Skill[] = [
+export const SKILL_GROUPS: SkillGroup[] = [
   {
-    name: "Excel",
-    blurb: "Advanced modelling, pivot engines & financial templates.",
-    project: "Sales Analytics Dashboard",
-    ring: 1,
-    color: "#22c55e",
-  },
-  {
-    name: "SQL",
-    blurb: "Joins, aggregations & analysis-ready data layers.",
-    project: "Banking Analytics Dashboard",
-    ring: 1,
-    color: "#38bdf8",
-  },
-  {
-    name: "Power BI",
-    blurb: "Star schemas, DAX measures & executive dashboards.",
-    project: "Sales Analytics Dashboard",
-    ring: 1,
-    color: "#f2c811",
-  },
-  {
-    name: "Python",
-    blurb: "Pandas, NumPy & automation for real datasets.",
-    project: "AI Stock Market Analysis",
-    ring: 2,
-    color: "#eab308",
-  },
-  {
-    name: "Tableau",
-    blurb: "Interactive storytelling & parameter-driven views.",
-    project: "Banking Analytics Dashboard",
-    ring: 2,
-    color: "#8b5cf6",
-  },
-  {
-    name: "Finance",
-    blurb: "Statements, valuation logic & market mechanics.",
-    project: "PGDM Finance @ KMS",
-    ring: 2,
+    title: "Domain Knowledge",
+    icon: "",
     color: "#34d399",
+    skills: [
+      "Financial Statement Analysis",
+      "Ratio Analysis",
+      "Cash Flow Analysis",
+      "Peer Benchmarking",
+      "Equity Research",
+      "Financial Reporting",
+      "EBITDA",
+      "PAT",
+      "ROA",
+      "ROE",
+      "Margin Analysis",
+    ],
   },
   {
-    name: "Accounting",
-    blurb: "Reading the numbers behind the business.",
-    project: "PGDM core terms",
-    ring: 1,
-    color: "#60a5fa",
+    title: "Valuation & Modelling",
+    icon: "",
+    color: "#38bdf8",
+    skills: [
+      "DCF Valuation",
+      "WACC",
+      "Terminal Growth",
+      "Relative Valuation (P/E)",
+      "Basic Financial Modelling",
+      "Forecasting Financial Statements",
+    ],
   },
   {
-    name: "Business Analysis",
-    blurb: "Framing problems into decision-ready insights.",
-    project: "All three flagship projects",
-    ring: 2,
-    color: "#f472b6",
-  },
-  {
-    name: "Streamlit",
-    blurb: "Shipping analytics as fast web apps.",
-    project: "Internal finance tools",
-    ring: 1,
-    color: "#fb7185",
-  },
-  {
-    name: "Data Analytics",
-    blurb: "End-to-end: raw data → insight → action.",
-    project: "AI Stock Market Analysis",
-    ring: 2,
+    title: "Technical Skills",
+    icon: "",
     color: "#a78bfa",
+    skills: [
+      "MS Excel (VLOOKUP, XLOOKUP, MATCH, FILTER, QUERY, Pivot Tables)",
+      "Google Sheets",
+      "Power BI",
+      "Basic SQL",
+      "Python",
+    ],
+  },
+  {
+    title: "Data & Corporate Skills",
+    icon: "",
+    color: "#f472b6",
+    skills: [
+      "Data Cleaning",
+      "Data Validation",
+      "KPI Tracking",
+      "Dashboard Development",
+      "Analytical Thinking",
+      "Communication",
+      "Time Management",
+      "Teamwork",
+    ],
+  },
+  {
+    title: "Investment Knowledge",
+    icon: "",
+    color: "#facc15",
+    skills: [
+      "Basic Stock Market Fundamentals",
+      "Investing",
+      "Portfolio Management Concepts",
+      "Financial Planning Basics",
+    ],
+  },
+  {
+    title: "CRM & Data Operations",
+    icon: "",
+    color: "#7dd3fc",
+    skills: [
+      "Bitrix24 CRM",
+      "Lead & Deal Pipeline Tracking",
+      "Data Management",
+      "Data Cleaning",
+      "Data Validation",
+      "KPI Tracking",
+    ],
   },
 ];

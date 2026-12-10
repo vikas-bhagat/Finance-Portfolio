@@ -1,7 +1,7 @@
 # Vikas Bhagat — 3D Portfolio
 
 Premium, interactive, frontend-only portfolio for **Vikas Bhagat** —
-*Finance × Data × Technology*.
+*Finance · Financial Analysis · Data Analytics*.
 
 Built with **Next.js 14 (App Router) + TypeScript + Tailwind CSS + React Three Fiber + Framer Motion**, designed for one-click deployment on **Vercel**. No backend. No database. No auth.
 
@@ -11,14 +11,14 @@ Built with **Next.js 14 (App Router) + TypeScript + Tailwind CSS + React Three F
 
 | Section | Highlights |
 |---|---|
-| **Hero** | Full-screen 3D data-sphere (lazy-loaded), mouse-reactive parallax, glass-framed profile photo with conic ring, floating ₹/📊/💻 chips |
-| **About** | Glassmorphism pillar cards (Finance / Data / Tech) with 3D tilt |
-| **Journey** | Clickable alternating timeline — BCA → PGDM → Future |
-| **Projects** | Large glass cards with dashboard mock previews, Problem/Solution/Features/Results + expandable Case Study |
-| **Finance Lab** | Terminal-style market workspace: KPI cards w/ SVG sparklines, sector heatmap, company analysis table, ratio screens, insights (static demo data) |
-| **Skill Universe** | Orbital CSS-3D skill system around a "VIKAS" core; hover tooltips + tap detail panel |
-| **Experience / Education** | Expandable cards & premium education cards |
-| **Resume** | Downloads from `/public/resume.pdf` + social links |
+| **Hero** | Full-screen 3D data-sphere (lazy-loaded), mouse-reactive parallax, glass-framed profile photo with conic ring, floating ₹/📈/📊 chips |
+| **About** | Glassmorphism pillar cards (Finance / Financial Analysis / Data & Tools) with 3D tilt |
+| **Journey** | Clickable alternating timeline — BCA → internships → PGDM → finance projects |
+| **Projects** | Two featured finance projects (Reliance valuation — ongoing; Eternal financial analysis) with conceptual model previews |
+| **Finance Lab** | Terminal-style workspace with KPI cards, sector heatmap, company table, ratio screens and insights — clearly labelled illustrative demo data |
+| **Skills** | Categorised finance-first skill cards covering domain knowledge, valuation, technical, data, investment and CRM skills |
+| **Experience / Education** | Three expandable internship cards & premium education cards |
+| **Resume** | Downloads the latest resume from `/public/Vikas-Bhagat-Resume-KMS.pdf` (DOCX also available) + contact links |
 | **Easter Egg** | Hidden `?` button (bottom-right) |
 
 Extras: floating glass navbar with active-section tracking + mobile hamburger, smooth scrolling, `prefers-reduced-motion` respected everywhere, JSON-LD person schema, sitemap & robots, low-power device fallbacks.
@@ -86,10 +86,8 @@ NEXT_PUBLIC_SITE_URL=https://your-domain.com
 
 1. **Photo** — drop your picture at `public/profile.png` **or** `public/profile.jpg`
    (the site auto-detects either; until then a "VB" monogram shows).
-2. **Résumé** — replace `public/resume.pdf`, or regenerate the placeholder with:
-   ```bash
-   npm run generate:resume
-   ```
+2. **Résumé** — the latest resume lives at
+   `public/Vikas-Bhagat-Resume-KMS.pdf` (and `.docx`). Replace both files to update.
 3. **Links & email** — edit `data/site.ts` (LinkedIn, GitHub, email are placeholders).
 4. **Content** — everything lives in typed data files:
 
@@ -106,8 +104,8 @@ NEXT_PUBLIC_SITE_URL=https://your-domain.com
 ├── data/                 # site, projects, skills, journey,
 │                         # experience, education, market (mock)
 ├── lib/                  # Sparkline, utils
-├── public/               # profile.png ← your photo, resume.pdf
-└── scripts/              # generate-resume.mjs (zero-dependency PDF)
+├── public/               # profile.png ← your photo, Vikas-Bhagat-Resume-KMS.pdf/.docx
+└── scripts/              # browser-test.mjs
 ```
 
 > Note: Finance Lab uses **static mock data by design** (frontend-only).

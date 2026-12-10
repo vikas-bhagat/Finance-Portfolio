@@ -39,7 +39,8 @@ function ExperienceCard({
               {exp.role}
             </h3>
             <p className="mt-0.5 truncate text-sm text-slate-500">
-              {exp.company} · {exp.type}
+              {exp.company}  {exp.type}
+              {exp.mode ? ` | ${exp.mode}` : ""}
             </p>
           </div>
           <div className="hidden shrink-0 font-mono text-xs tracking-wider text-slate-400 sm:block">
@@ -77,7 +78,7 @@ function ExperienceCard({
                 <ul className="space-y-2">
                   {exp.responsibilities.map((r) => (
                     <li key={r} className="flex gap-2.5 text-sm leading-relaxed text-slate-300">
-                      <span className="text-accent">▸</span>
+                      <span className="text-accent"></span>
                       {r}
                     </li>
                   ))}
@@ -101,7 +102,7 @@ function ExperienceCard({
                 {exp.keyLearning && (
                   <div className="mt-5 rounded-2xl border border-violet-glow/20 bg-violet-glow/[0.06] p-4">
                     <p className="font-mono text-[10px] uppercase tracking-[0.25em] text-violet-glow">
-                      🔑 Key Learning
+                       Key Learning
                     </p>
                     <p className="mt-1.5 text-sm italic leading-relaxed text-slate-300">
                       &ldquo;{exp.keyLearning}&rdquo;
@@ -124,13 +125,13 @@ export default function ExperienceTimeline() {
     <section id="experience" className="relative py-24 md:py-32">
       <div className="mx-auto max-w-4xl px-6">
         <SectionHeading
-          eyebrow="Experience"
+          eyebrow="Internship Experience"
           title={
             <>
               WHERE I&apos;VE <span className="text-gradient">WORKED</span>
             </>
           }
-          subtitle="Expand a role to see responsibilities, tools and the biggest takeaway."
+          subtitle="Three internships across financial analysis and data operations. Expand a role to see responsibilities and tools."
         />
 
         <div className="space-y-5">

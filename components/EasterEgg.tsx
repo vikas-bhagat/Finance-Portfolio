@@ -14,10 +14,10 @@ export default function EasterEgg() {
         transition={{ delay: 2.5, duration: 1 }}
         onClick={() => setFound(true)}
         aria-label="Secret button"
-        title="? "
+        title="| "
         className="fixed bottom-5 right-5 z-50 flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-white/[0.04] font-display text-sm font-bold text-slate-600 backdrop-blur-md transition-all duration-300 hover:rotate-12 hover:border-accent/50 hover:text-accent"
       >
-        ?
+        |
       </motion.button>
 
       <AnimatePresence>
@@ -41,7 +41,7 @@ export default function EasterEgg() {
                 aria-hidden
                 className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-violet-glow to-transparent"
               />
-              <p className="text-3xl">👀</p>
+              <p className="text-3xl"></p>
               <h3 className="mt-4 font-display text-2xl font-bold text-white">
                 You found the secret
               </h3>
@@ -53,7 +53,7 @@ export default function EasterEgg() {
                 onClick={() => setFound(false)}
                 className="btn-secondary mt-8 !px-8 !py-3 text-xs"
               >
-                NICE ✦
+                NICE 
               </button>
             </motion.div>
           </motion.div>
