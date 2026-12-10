@@ -42,7 +42,7 @@ const result = await page.evaluate(() => {
     })),
     buttons: {
       exploreWork: !!Array.from(document.querySelectorAll("a")).find((a) => a.textContent.includes("EXPLORE MY WORK")),
-      resume: !!Array.from(document.querySelectorAll("a")).find((a) => a.getAttribute("href") === "/Vikas-Bhagat-Resume-KMS.pdf"),
+      resume: !!Array.from(document.querySelectorAll("a")).find((a) => a.getAttribute("href") === "/Vikas-Bhagat-Resume-KMS%20(1).pdf"),
       mailto: !!Array.from(document.querySelectorAll("a")).find((a) => a.href.startsWith("mailto:vikasbhagat3011@gmail.com")),
       linkedin: !!Array.from(document.querySelectorAll("a")).find((a) => a.href === "https://www.linkedin.com/in/vikas-bhagat-/"),
       phone: !!Array.from(document.querySelectorAll("a")).find((a) => a.href.startsWith("tel:")),

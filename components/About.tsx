@@ -43,20 +43,25 @@ export default function About() {
           eyebrow="About Me"
           title={
             <>
-              WHO IS <span className="text-gradient">VIKAS|</span>
+              BEYOND THE <span className="text-gradient">NUMBERS</span>
             </>
           }
+          subtitle="Understanding businesses through financial analysis, valuation and data-driven insights."
         />
 
         <Reveal className="max-w-3xl">
-          <blockquote className="glass relative rounded-3xl p-8 text-lg leading-relaxed text-slate-300 shadow-card md:p-10">
+          <blockquote className="glass group relative overflow-hidden rounded-3xl border-white/10 p-8 text-lg leading-relaxed text-slate-300 shadow-card md:p-10">
             <span
               aria-hidden
               className="absolute -top-5 left-8 font-display text-7xl leading-none text-accent/30"
             >
               &ldquo;
             </span>
-            <div className="space-y-4">
+            <div
+              aria-hidden
+              className="pointer-events-none absolute -right-16 -top-16 h-40 w-40 rounded-full bg-accent/10 blur-3xl transition-opacity duration-500 group-hover:opacity-100"
+            />
+            <div className="relative space-y-4">
               <p>
                 I am currently pursuing{" "}
                 <span className="font-semibold text-white">PGDM in Finance</span>{" "}
@@ -75,6 +80,10 @@ export default function About() {
                 analytical skills.
               </p>
             </div>
+            <div
+              aria-hidden
+              className="mt-6 h-px w-24 bg-gradient-to-r from-accent/70 to-transparent"
+            />
           </blockquote>
         </Reveal>
 

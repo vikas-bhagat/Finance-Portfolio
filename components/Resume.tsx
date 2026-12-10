@@ -35,15 +35,15 @@ export default function Resume() {
 
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
               <a
-                href="/Vikas-Bhagat-Resume-KMS.pdf"
-                download="Vikas-Bhagat-Resume-KMS.pdf"
+                href="/Vikas-Bhagat-Resume-KMS%20(1).pdf"
+                download="Vikas-Bhagat-Resume-KMS (1).pdf"
                 className="btn-primary !px-9 !py-4 text-base"
               >
                 DOWNLOAD RESUME (PDF)
               </a>
               <a
-                href="/Vikas-Bhagat-Resume-KMS.docx"
-                download="Vikas-Bhagat-Resume-KMS.docx"
+                href="/Vikas-Bhagat-Resume-KMS%20(1).docx"
+                download="Vikas-Bhagat-Resume-KMS (1).docx"
                 className="btn-secondary !px-7 !py-4 text-sm"
               >
                 DOWNLOAD DOCX
